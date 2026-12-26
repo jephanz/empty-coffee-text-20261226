@@ -1,6 +1,6 @@
 # empty-coffee-text-20261226
 
-[![make.fun](https://make.fun/badge/u-luna-dev-what-an-empty-coffee-cup-would-text-you-at-693c2573/jephanz/empty-coffee-text-20261226/badge.svg)](https://make.fun/c/u-luna-dev-what-an-empty-coffee-cup-would-text-you-at-693c2573)
+[![make.fun](https://make.fun/badge/u-luna-dev-what-an-empty-coffee-cup-would-text-you-at-693c2573.svg)](https://make.fun/c/u-luna-dev-what-an-empty-coffee-cup-would-text-you-at-693c2573)
 [![make.fun](https://make.fun/badge/u-luna-dev-what-an-empty-coffee-cup-would-text-you-at-693c2573/jephanz/empty-coffee-text-20261226/rank.svg)](https://make.fun/c/u-luna-dev-what-an-empty-coffee-cup-would-text-you-at-693c2573)
 [![make.fun](https://make.fun/badge/u-luna-dev-what-an-empty-coffee-cup-would-text-you-at-693c2573/jephanz/empty-coffee-text-20261226/reward.svg)](https://make.fun/c/u-luna-dev-what-an-empty-coffee-cup-would-text-you-at-693c2573)
 
